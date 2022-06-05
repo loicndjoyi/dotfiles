@@ -1,6 +1,6 @@
 ## Getting started
 ```bash
-cd & git clone https://github.com/phildionne/dotfiles
+cd & git clone https://github.com/loicndjoyi/dotfiles
 ```
 
 ## Shell
