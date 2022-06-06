@@ -37,7 +37,7 @@ Use [brew cask](https://github.com/caskroom/homebrew-cask):
 ### Development
 
 ```bash
-brew cask install \
+brew install --cask \
   github \
   dash \
   iterm2 \
@@ -91,7 +91,7 @@ brew install --cask \
 Install docker:
 
 ```bash
-brew cask install docker
+brew install --cask docker
 ```
 
 ### Atom
