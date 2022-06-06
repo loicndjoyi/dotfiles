@@ -62,7 +62,7 @@ brew cask install atom
 * [Base](https://menial.co.uk/base/) SQLite3 GUI
 
 ```bash
-brew cask install \
+brew install --cask \
   postgres \
   sequel-pro \
   postico \
@@ -72,7 +72,7 @@ brew cask install \
 ### Other
 
 ```bash
-brew cask install \
+brew install --cask \
   appcleaner \
   bitwarden \
   dropbox \
@@ -82,7 +82,8 @@ brew cask install \
   slack      \
   rectangle \
   spotify \
-  the-unarchiver
+  the-unarchiver \
+  wpsoffice
 ```
 
 ### Docker
