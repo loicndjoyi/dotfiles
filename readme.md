@@ -43,18 +43,13 @@ brew install \
 
 ## Apps
 
-Use [brew cask](https://github.com/caskroom/homebrew-cask):
+
 
 ### Development
 
+
 ```bash
-brew install --cask \
-  github \
-  dash \
-  iterm2 \
-  ngrok \
-  bruno \
-  visual-studio-code
+brew install --cask github dash iterm2 ngrok bruno visual-studio-code
 ```
 
 * [Github Desktop](https://desktop.github.com/)
@@ -69,26 +64,17 @@ brew install --cask \
 * [Postico](https://eggerapps.at/postico/) PostgreSQL GUI
 * [Base](https://menial.co.uk/base/) SQLite3 GUI
 
+
 ```bash
-brew install --cask \
-  postgres \
-  postico \
-  base
+brew install --cask postico base
+# For Postgres, use Postgres.app from https://postgresapp.com/
 ```
 
 ### Other
 
+
 ```bash
-brew install --cask \
-  appcleaner \
-  bitwarden \
-  google-backup-and-sync \
-  google-chrome \
-  sketch \
-  slack \
-  rectangle \
-  the-unarchiver \
-  wpsoffice
+brew install --cask appcleaner bitwarden google-chrome sketch slack rectangle the-unarchiver wpsoffice
 ```
 
 ### Docker
@@ -112,32 +98,9 @@ cd ~/dotfiles
 rake install
 ```
 
-### OSX
 
-#### Defaults
+## macOS Tips
 
-Set OSX defaults:
+- For system tweaks, see [macOS Defaults](https://github.com/mathiasbynens/dotfiles/blob/main/.macos) or maintain your own `osx/set-defaults.sh` if needed.
+- For security, follow up-to-date macOS security guides (the [drduh guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) is still a good resource).
 
-```bash
-source $HOME/dotfiles/osx/set-defaults.sh
-```
-
-*optional* - Allow to [write](http://apple.stackexchange.com/questions/152661/write-to-ntfs-formated-drives-on-yosemite) to ntfs formated drives:
-
-```bash
-brew install homebrew/fuse/ntfs-3g
-sudo mv /sbin/mount_ntfs /sbin/mount_ntfs.original
-sudo ln -s /usr/local/sbin/mount_ntfs /sbin/mount_ntfs
-```
-
-#### Security
-
-Make you mac secure; mostly taken from [this guide](https://github.com/drduh/OS-X-Yosemite-Security-and-Privacy-Guide).
-
-1. Enable [firewall](https://github.com/drduh/OS-X-Yosemite-Security-and-Privacy-Guide#firewall)
-2. Disable [spotlight suggestions](https://github.com/drduh/OS-X-Yosemite-Security-and-Privacy-Guide#spotlight-suggestions)
-3. Configure [hosts file](https://github.com/drduh/OS-X-Yosemite-Security-and-Privacy-Guide#hosts-file); I use [this one](http://someonewhocares.org/hosts/zero/hosts).
-4. Use latest OpenSSL: `brew install openssl`
-5. Use curl with openssl: `brew install curl --with-openssl && brew link --force curl`
-6. Deactivate Chrome's Flash plugin by visiting `chrome://plugins/`
-7. Use CloudFlare's DNS [1.1.1.1](https://1.1.1.1/)
